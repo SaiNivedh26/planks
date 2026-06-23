@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0079387,1,0.8979938232421876,"AI Engineer with 6.9 yrs, 6+ yrs in applied ML/AI; built retrieval/ranking systems at Microsoft; built recommendation systems; highly engaged (response rate 81%); India-based (Trivandrum, Kerala)"
+CAND_0043228,2,0.8940281238555908,"Applied ML Engineer with 6.8 yrs, 6+ yrs in applied ML/AI; built retrieval/ranking systems at Zoho; built recommendation systems; India-based (Chennai, Tamil Nadu); concerns: not actively looking"
+CAND_0011687,3,0.8879426334381104,"Senior NLP Engineer with 7.8 yrs, 7+ yrs in applied ML/AI; built retrieval/ranking systems at Niramai; shipped retrieval/ranking systems; highly engaged (response rate 89%); India-based (Indore, Madhya Pradesh)"
+CAND_0080766,4,0.8816002035140992,"Staff Machine Learning Engineer with 8.8 yrs, 8+ yrs in applied ML/AI; built retrieval/ranking systems at Aganitha; shipped retrieval/ranking systems; India-based (Coimbatore, Tamil Nadu); concerns: not actively looking"
+CAND_0077337,5,0.8669868133735655,"Staff Machine Learning Engineer with 7.0 yrs, 6+ yrs in applied ML/AI; built retrieval/ranking systems at Paytm; shipped retrieval/ranking systems; highly engaged (response rate 95%); India-based (Kochi, Kerala); concerns: 60-day notice"
+CAND_0033861,6,0.8553842990086873,"Senior NLP Engineer with 8.0 yrs, 7+ yrs in applied ML/AI; built retrieval/ranking systems at Mad Street Den; shipped retrieval/ranking systems; India-based (Vizag, Andhra Pradesh); concerns: not actively looking"
+CAND_0087630,7,0.85407632862854,"AI Engineer with 7.2 yrs, 7+ yrs in applied ML/AI; built retrieval/ranking systems at Vedantu; built recommendation systems; Gurgaon, Haryana-based; concerns: not actively looking"
+CAND_0006567,8,0.8540143130302428,"Senior AI Engineer with 7.9 yrs, 7+ yrs in applied ML/AI; built retrieval/ranking systems at Razorpay; shipped retrieval/ranking systems; highly engaged (response rate 79%); Noida, Uttar Pradesh-based; concerns: 60-day notice"
+CAND_0061257,9,0.8529511589050294,"Staff Machine Learning Engineer with 8.0 yrs, 7+ yrs in applied ML/AI; built retrieval/ranking systems at LinkedIn; shipped retrieval/ranking systems; highly engaged (response rate 87%); Noida, Uttar Pradesh-based"
+CAND_0046064,10,0.849069178390503,"Senior NLP Engineer with 8.9 yrs, 8+ yrs in applied ML/AI; built retrieval/ranking systems at Salesforce; shipped retrieval/ranking systems; highly engaged (response rate 78%); India-based (Coimbatore, Tamil Nadu)"
+CAND_0062247,11,0.8478659982681276,AI Engineer with 7.3 yrs at Google; 7 yrs in ML/AI roles; built retrieval/ranking systems at Google; response rate 78%
+CAND_0039754,12,0.8478085447311402,Senior Applied Scientist with 16.2 yrs at Meta; 8 yrs in ML/AI roles; built retrieval/ranking systems at Meta; response rate 81%
+CAND_0095528,13,0.8472192805449168,Senior Data Scientist with 5.3 yrs at Netflix; 5 yrs in ML/AI roles; built retrieval/ranking systems at Netflix; response rate 55%
+CAND_0044222,14,0.8465888196849822,AI Engineer with 7.7 yrs at PolicyBazaar; 7 yrs in ML/AI roles; built retrieval/ranking systems at PolicyBazaar; response rate 60%
+CAND_0068811,15,0.8411028808059693,Applied ML Engineer with 8.0 yrs at Freshworks; 7 yrs in ML/AI roles; built retrieval/ranking systems at Freshworks
+CAND_0033179,16,0.8333511464309693,AI Research Engineer with 6.9 yrs at Wipro; 6 yrs in ML/AI roles; built retrieval/ranking systems at Wipro; response rate 84%; concerns: services company
+CAND_0037980,17,0.8318944965362549,Senior Applied Scientist with 9.0 yrs at Niramai; 8 yrs in ML/AI roles; built retrieval/ranking systems at Niramai; response rate 63%
+CAND_0065878,18,0.8304084971745809,Senior Data Scientist with 7.8 yrs at Niramai; 7 yrs in ML/AI roles; built retrieval/ranking systems at Niramai
+CAND_0071974,19,0.8266452134418488,Senior AI Engineer with 7.8 yrs at Netflix; 7 yrs in ML/AI roles; built retrieval/ranking systems at Netflix; response rate 76%
+CAND_0083879,20,0.8245153968811035,Machine Learning Engineer with 7.1 yrs at Ola; 7 yrs in ML/AI roles; built retrieval/ranking systems at PhonePe
+CAND_0015528,21,0.8234412951660157,Applied ML Engineer with 7.4 yrs at Krutrim; 7 yrs in ML/AI roles; built retrieval/ranking systems at Krutrim; response rate 53%; concerns: not actively looking
+CAND_0005311,22,0.8164523998260499,AI Research Engineer with 5.7 yrs at Aganitha; 5 yrs in ML/AI roles; NLP work at Aganitha
+CAND_0094759,23,0.8159018920898439,Lead AI Engineer with 8.6 yrs at Meta; 8 yrs in ML/AI roles; built retrieval/ranking systems at Meta; concerns: not actively looking
+CAND_0046525,24,0.8110081036720276,Senior Machine Learning Engineer with 6.1 yrs at Genpact AI; 6 yrs in ML/AI roles; built retrieval/ranking systems at Genpact AI; response rate 88%
+CAND_0076163,25,0.8092914954853058,NLP Engineer with 6.9 yrs at Ola; 6 yrs in ML/AI roles; built retrieval/ranking systems at Ola; response rate 84%
+CAND_0093193,26,0.8072784135437012,"Senior Machine Learning Engineer with 7.9 yrs at Niramai; 7 yrs in ML/AI roles; skills: Ranking Systems, TensorFlow; response rate 61%"
+CAND_0091534,27,0.8042529565811157,AI Engineer with 16.6 yrs at Flipkart; 7 yrs in ML/AI roles; built retrieval/ranking systems at Flipkart; response rate 84%; concerns: not actively looking
+CAND_0032216,28,0.8021994618301392,ML Engineer with 6.1 yrs at upGrad; 6 yrs in ML/AI roles; NLP work at Zoho
+CAND_0068932,29,0.798759554300152,ML Engineer with 5.2 yrs at Krutrim; 5 yrs in ML/AI roles; built retrieval/ranking systems at Krutrim; response rate 82%
+CAND_0064326,30,0.7973017959880829,Search Engineer with 7.6 yrs at Sarvam AI; 7 yrs in ML/AI roles; built retrieval/ranking systems at Sarvam AI; response rate 94%
+CAND_0043860,31,0.7954407342910766,Junior ML Engineer with 6.1 yrs at Aganitha; 6 yrs in ML/AI roles; built retrieval/ranking systems at Aganitha; response rate 81%
+CAND_0064888,32,0.7938427341461183,ML Engineer with 5.8 yrs at Verloop.io; 5 yrs in ML/AI roles; NLP work at Verloop.io; response rate 92%
+CAND_0008295,33,0.7918076404953002,AI Research Engineer with 6.5 yrs at Razorpay; 6 yrs in ML/AI roles; NLP work at Razorpay; response rate 89%
+CAND_0095213,34,0.7873538377563477,"ML Engineer with 5.1 yrs at Genpact AI; 5 yrs in ML/AI roles; skills: scikit-learn, LoRA; response rate 67%; concerns: not actively looking"
+CAND_0010685,35,0.7872305030822755,NLP Engineer with 6.7 yrs at Rephrase.ai; 6 yrs in ML/AI roles; built retrieval/ranking systems at Rephrase.ai; response rate 83%
+CAND_0093331,36,0.7817394203186036,NLP Engineer with 16.1 yrs at Genpact AI; 7 yrs in ML/AI roles; built retrieval/ranking systems at InMobi; concerns: not actively looking
+CAND_0023458,37,0.7803767587547302,AI Research Engineer with 5.0 yrs at BYJU'S; 5 yrs in ML/AI roles; NLP work at Observe.AI; response rate 69%
+CAND_0051466,38,0.7800843176364899,"AI Research Engineer with 5.3 yrs at Niramai; 5 yrs in ML/AI roles; skills: Information Retrieval, PyTorch; response rate 65%"
+CAND_0004402,39,0.7782585209846496,AI Research Engineer with 6.0 yrs at Yellow.ai; 5 yrs in ML/AI roles; built retrieval/ranking systems at Yellow.ai; response rate 83%
+CAND_0008425,40,0.7769070681476593,Senior NLP Engineer with 7.8 yrs at Ola; 7 yrs in ML/AI roles; built retrieval/ranking systems at Ola; response rate 66%; concerns: 90-day notice
+CAND_0092255,41,0.775739455795288,ML Engineer with 5.2 yrs at InMobi; 5 yrs in ML/AI roles; built retrieval/ranking systems at Saarthi.ai
+CAND_0098952,42,0.7753281436729431,AI Research Engineer with 5.5 yrs at CRED; 5 yrs in ML/AI roles; built retrieval/ranking systems at Rephrase.ai; response rate 66%
+CAND_0088025,43,0.7745958772468566,Staff Machine Learning Engineer with 8.6 yrs at Yellow.ai; 8 yrs in ML/AI roles; built retrieval/ranking systems at Yellow.ai; response rate 83%; concerns: 90-day notice
+CAND_0095619,44,0.7745803157806397,NLP Engineer with 15.6 yrs at Nykaa; 4 yrs in ML/AI roles; built retrieval/ranking systems at Nykaa; response rate 90%
+CAND_0038368,45,0.7744096201896669,"ML Engineer with 5.4 yrs at PhonePe; 5 yrs in ML/AI roles; skills: Embeddings, QLoRA; response rate 68%; concerns: not actively looking"
+CAND_0017178,46,0.77407472114563,ML Engineer with 4.2 yrs at Swiggy; 4 yrs in ML/AI roles; built retrieval/ranking systems at Swiggy; response rate 85%; concerns: not actively looking
+CAND_0005509,47,0.774038585472107,Data Scientist with 6.0 yrs at Ola; 5 yrs in ML/AI roles; built retrieval/ranking systems at Ola
+CAND_0007009,48,0.7739093929290772,Recommendation Systems Engineer with 7.9 yrs at Wysa; 7 yrs in ML/AI roles; built retrieval/ranking systems at Wysa; response rate 62%
+CAND_0030953,49,0.7719227581710816,Search Engineer with 7.8 yrs at Nykaa; 7 yrs in ML/AI roles; built retrieval/ranking systems at Nykaa; response rate 63%; concerns: not actively looking
+CAND_0022274,50,0.7694045047124228,"AI Research Engineer with 4.5 yrs at Yellow.ai; 4 yrs in ML/AI roles; skills: Recommendation Systems, Fine-tuning LLMs; concerns: not actively looking"
+CAND_0033445,51,0.7692697483062746,"ML Engineer with 6.8 yrs; some Information Retrieval experience; 80 months AI experience; adjacent skills, included as stretch pick"
+CAND_0065139,52,0.7682537011375428,AI Research Engineer with 5.2 yrs; some Hugging Face Transformers experience; 61 months AI experience; concerns: not actively looking
+CAND_0041669,53,0.7661317405796051,"Recommendation Systems Engineer with 8.0 yrs; some QLoRA experience; 95 months AI experience; adjacent skills, included as stretch pick"
+CAND_0030946,54,0.7659264791679382,"Junior ML Engineer with 6.7 yrs; some Embeddings experience; 79 months AI experience; adjacent skills, included as stretch pick"
+CAND_0040946,55,0.765655632125473,"AI Research Engineer with 6.0 yrs; some Hugging Face Transformers experience; 71 months AI experience; adjacent skills, included as stretch pick"
+CAND_0053605,56,0.7652619030761718,"Senior Software Engineer (ML) with 6.9 yrs; some RAG experience; 82 months AI experience; adjacent skills, included as stretch pick"
+CAND_0018549,57,0.7623390662384032,"Recommendation Systems Engineer with 6.8 yrs; some Fine-tuning LLMs experience; 81 months AI experience; adjacent skills, included as stretch pick"
+CAND_0016659,58,0.7614834273338318,"ML Engineer with 4.4 yrs; some Sentence Transformers experience; 52 months AI experience; adjacent skills, included as stretch pick"
+CAND_0081852,59,0.7611153396606446,"Senior Data Scientist with 5.9 yrs; some LoRA experience; 70 months AI experience; adjacent skills, included as stretch pick"
+CAND_0098846,60,0.7605157460212707,"AI Engineer with 7.6 yrs; some Hugging Face Transformers experience; 90 months AI experience; adjacent skills, included as stretch pick"
+CAND_0015493,61,0.7600500082015992,"Data Scientist with 6.4 yrs; some scikit-learn experience; 75 months AI experience; adjacent skills, included as stretch pick"
+CAND_0097176,62,0.7599488510131837,"ML Engineer with 5.9 yrs; some PyTorch experience; 69 months AI experience; adjacent skills, included as stretch pick"
+CAND_0013665,63,0.7596200632629395,Senior Software Engineer (ML) with 5.2 yrs; some QLoRA experience; 61 months AI experience; concerns: not actively looking
+CAND_0062561,64,0.7589307708740236,"ML Engineer with 5.9 yrs; some Information Retrieval experience; 70 months AI experience; adjacent skills, included as stretch pick"
+CAND_0091254,65,0.758902381877899,"AI Research Engineer with 5.2 yrs; some scikit-learn experience; 61 months AI experience; adjacent skills, included as stretch pick"
+CAND_0026942,66,0.758010041999817,"Junior ML Engineer with 6.0 yrs; some TensorFlow experience; 72 months AI experience; adjacent skills, included as stretch pick"
+CAND_0014440,67,0.7576237776374817,"Recommendation Systems Engineer with 6.4 yrs; some Fine-tuning LLMs experience; 76 months AI experience; adjacent skills, included as stretch pick"
+CAND_0017590,68,0.7575806678577424,"AI Research Engineer with 5.1 yrs; some TensorFlow experience; 60 months AI experience; adjacent skills, included as stretch pick"
+CAND_0024147,69,0.7571703951168061,"ML Engineer with 5.9 yrs; some Recommendation Systems experience; 70 months AI experience; adjacent skills, included as stretch pick"
+CAND_0054100,70,0.7567574282932282,"Junior ML Engineer with 6.0 yrs; some QLoRA experience; 71 months AI experience; adjacent skills, included as stretch pick"
+CAND_0066035,71,0.7561024576091766,"Data Scientist with 6.7 yrs; some Information Retrieval experience; 79 months AI experience; adjacent skills, included as stretch pick"
+CAND_0072091,72,0.7557613426208496,ML Engineer with 4.6 yrs; some Information Retrieval experience; 54 months AI experience; concerns: not actively looking
+CAND_0062413,73,0.7551196493339539,"AI Research Engineer with 6.6 yrs; 78 months AI experience; adjacent skills, included as stretch pick"
+CAND_0076251,74,0.7539358825225829,"Search Engineer with 7.6 yrs; some Fine-tuning LLMs experience; 91 months AI experience; adjacent skills, included as stretch pick"
+CAND_0011432,75,0.7529896097437542,"Senior Data Scientist with 7.6 yrs; some QLoRA experience; 90 months AI experience; adjacent skills, included as stretch pick"
+CAND_0020845,76,0.7528466857643128,"AI Research Engineer with 7.0 yrs; some scikit-learn experience; 83 months AI experience; adjacent skills, included as stretch pick"
+CAND_0094728,77,0.752649057044983,AI Specialist with 6.5 yrs; some RAG experience; 77 months AI experience; concerns: not actively looking
+CAND_0069718,78,0.7507226652374266,"ML Engineer with 5.7 yrs; 67 months AI experience; adjacent skills, included as stretch pick"
+CAND_0070398,79,0.7491575225448608,Machine Learning Engineer with 7.2 yrs; some RAG experience; 85 months AI experience; concerns: 120-day notice
+CAND_0040506,80,0.7490842997398377,AI Research Engineer with 3.9 yrs; some TensorFlow experience; 46 months AI experience; concerns: not actively looking
+CAND_0011327,81,0.7470146528911591,"AI Research Engineer with 6.3 yrs; some Sentence Transformers experience; 74 months AI experience; adjacent skills, included as stretch pick"
+CAND_0013393,82,0.744920698097229,"ML Engineer with 5.3 yrs; some Embeddings experience; 62 months AI experience; adjacent skills, included as stretch pick"
+CAND_0066690,83,0.7444480304718017,"ML Engineer with 4.8 yrs; some Hugging Face Transformers experience; 57 months AI experience; adjacent skills, included as stretch pick"
+CAND_0010541,84,0.743937514705658,"AI Research Engineer with 6.2 yrs; some LoRA experience; 74 months AI experience; adjacent skills, included as stretch pick"
+CAND_0091890,85,0.7436943598747254,"AI Research Engineer with 4.7 yrs; some scikit-learn experience; 55 months AI experience; adjacent skills, included as stretch pick"
+CAND_0080051,86,0.7436494115829467,"Data Scientist with 5.2 yrs; some Information Retrieval experience; 62 months AI experience; adjacent skills, included as stretch pick"
+CAND_0008202,87,0.7432933183517456,Senior Software Engineer (ML) with 5.7 yrs; some PyTorch experience; 67 months AI experience; concerns: not actively looking
+CAND_0057162,88,0.742870799161911,"ML Engineer with 4.2 yrs; some RAG experience; 50 months AI experience; adjacent skills, included as stretch pick"
+CAND_0016432,89,0.7427763191223145,AI Research Engineer with 4.6 yrs; some LoRA experience; 54 months AI experience; concerns: not actively looking
+CAND_0093883,90,0.742383037776947,"AI Research Engineer with 5.0 yrs; some LoRA experience; 59 months AI experience; adjacent skills, included as stretch pick"
+CAND_0043637,91,0.7416487456588746,"Junior ML Engineer with 5.5 yrs; some PyTorch experience; 65 months AI experience; adjacent skills, included as stretch pick"
+CAND_0017960,92,0.7415431977176666,"Recommendation Systems Engineer with 7.7 yrs; some QLoRA experience; 91 months AI experience; adjacent skills, included as stretch pick"
+CAND_0040955,93,0.7406565864562988,Junior ML Engineer with 6.6 yrs; some Sentence Transformers experience; 78 months AI experience; concerns: not actively looking
+CAND_0074123,94,0.7398057699203493,"Data Scientist with 6.9 yrs; some Hugging Face Transformers experience; 82 months AI experience; adjacent skills, included as stretch pick"
+CAND_0098780,95,0.7381702927036285,"AI Research Engineer with 5.9 yrs; some Sentence Transformers experience; 70 months AI experience; adjacent skills, included as stretch pick"
+CAND_0005477,96,0.7380784730930328,"ML Engineer with 6.2 yrs; some QLoRA experience; 73 months AI experience; adjacent skills, included as stretch pick"
+CAND_0070225,97,0.7375824839363099,"ML Engineer with 6.0 yrs; some Hugging Face Transformers experience; 71 months AI experience; adjacent skills, included as stretch pick"
+CAND_0069905,98,0.7375676141166686,Applied ML Engineer with 6.6 yrs; some LoRA experience; 78 months AI experience; concerns: 90-day notice
+CAND_0078508,99,0.7373421744537354,AI Research Engineer with 5.2 yrs; some Sentence Transformers experience; 62 months AI experience; concerns: not actively looking
+CAND_0052706,100,0.7372006566257476,"AI Research Engineer with 5.1 yrs; some scikit-learn experience; 61 months AI experience; adjacent skills, included as stretch pick"

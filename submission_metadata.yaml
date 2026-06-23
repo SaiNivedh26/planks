@@ -1,0 +1,53 @@
+team_name: "redrob-rankers"
+
+primary_contact:
+  name: "Sai Nivedh"
+  email: "sainivedh@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Sai Nivedh"
+    email: "sainivedh@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/sai-nivedh-26/redrob-ranking"
+
+sandbox_link: "https://huggingface.co/spaces/sai-nivedh-26/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Local Linux Machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.12"
+  os: "Ubuntu"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 5
+
+ai_tools_used:
+  - "Claude"
+  - "GitHub Copilot"
+
+ai_usage_summary: |
+  Used Claude for architecture discussion and code review. Used Copilot for autocomplete.
+  No candidate data was fed to any LLM. All ranking logic is rule-based with semantic embeddings.
+
+methodology_summary: |
+  Hybrid ranking system combining semantic embeddings (24%) with rule-based scoring (76%).
+  Semantic layer uses sentence-transformers to encode candidate profiles and compute similarity to JD.
+  Rule-based layer scores: title match (15%), career history at product companies (15%),
+  skills match for IR/ML/Python (15%), experience years (8%), engagement signals (8%),
+  recency (6%), education (4%), and assessment scores (5%).
+  Multipliers applied for notice period, location (India preferred), and keyword stuffing penalty.
+  Honeypot detection filters impossible profiles via timeline consistency checks.
+  Reasoning generation creates specific, JD-connected explanations for each candidate.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
