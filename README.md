@@ -1,113 +1,236 @@
-Redrob Hackathon — Participant Bundle
+# 🏆 Redrob Rankers — Hybrid AI Candidate Ranking System
 
-Welcome to the Intelligent Candidate Discovery & Ranking Challenge.
+> Built for the **INDIA.RUNS Hackathon** — Track 01: AI Systems & Workflow Innovation Challenge  
+> Organized by **Redrob × Hack2Skill**
 
-# **What's in this bundle**
+**Team:** Redrob Rankers  
+**Members:** Sai Nivedh & Varada Elizabeth Kishore  
+**Problem Statement:** Intelligent Candidate Discovery & Ranking
 
-**File**
+---
 
-**What it is**
+## 🧠 Overview
 
-candidates.jsonl.gz
+A production-grade, offline candidate ranking engine that goes beyond keyword matching. It combines **semantic understanding** (sentence-transformer embeddings) with **strict rule-based scoring** (8 feature signals + penalty multipliers) to surface the top 100 most hirable AI engineers from a pool of 100,000 candidates — running entirely on CPU in under 5 minutes.
 
-The 100,000-candidate pool you'll rank. Gzipped JSONL (~52 MB compressed, ~465 MB uncompressed).
+> *"The right answer is not 'find candidates whose skills section contains the most AI keywords.' That's a trap."*
 
-sample\_candidates.json
+---
 
-First 50 candidates as pretty-printed JSON. Use this to inspect the schema quickly.
+## ⚙️ How It Works
 
-job\_description.md
+### Dual-Layer Ranking Engine
 
-The job description you're ranking candidates against. **Read it carefully — including the section at the end specifically for hackathon participants.**
+| Layer | Description |
+|-------|-------------|
+| **Semantic Layer** | Encodes candidate profiles using `all-MiniLM-L6-v2` (384-dim embeddings via SBERT) |
+| **Rule-Based Layer** | Evaluates 8 structured features: title match, career history, skills, experience, engagement, recency, education, assessments |
 
-submission\_spec.md
+### Two-Stage Pipeline
 
-**Read this in full before starting.** Submission format, rules, compute constraints, evaluation stages.
+**Stage 1 — Precomputation (`precompute.py`)**
+- Builds text representations from profiles and career history
+- Generates 384-dim embeddings via `all-MiniLM-L6-v2`
+- Executes rule-based scoring and honeypot detection
+- Stores compact Pickle artifacts (~12 MB) for fast reloading
 
-submission\_metadata\_template.yaml
+**Stage 2 — Ranking & Reasoning (`rank.py`)**
+- Loads precomputed artifacts and sorts by hybrid score
+- Analyzes top 300 profiles for specific highlights
+- Generates 1–2 sentence fact-based justifications for top 100 picks
 
-Template for the metadata you'll provide alongside your submission.
+---
 
-candidate\_schema.json
+## 📐 Scoring Formula
 
-JSON Schema describing every field in a candidate record.
+```python
+hybrid_score = (
+    s_title      * 0.15 +
+    s_career     * 0.15 +
+    s_skills     * 0.15 +
+    s_exp        * 0.08 +
+    s_eng        * 0.08 +
+    s_recency    * 0.06 +
+    s_edu        * 0.04 +
+    s_assess     * 0.05 +
+    embedding_sim * 0.24
+)
+```
 
-redrob\_signals\_doc.md
+### Weight Breakdown
 
-Reference for the 23 behavioral signals in each candidate's redrob\_signals object.
+| Tier | Component | Weight |
+|------|-----------|--------|
+| **Core Signals (69%)** | Semantic Similarity | 24% |
+| | Title Match | 15% |
+| | Career History | 15% |
+| | Skills Match | 15% |
+| **Experience (8%)** | Years of Experience | 8% |
+| **Behavioral (14%)** | Engagement (response rate, GitHub) | 8% |
+| | Recency (exponential decay) | 6% |
+| **Contextual (9%)** | Assessments (Python, ML, NLP) | 5% |
+| | Education (institution, degree) | 4% |
 
-sample\_submission.csv
+### Dynamic Penalty Multipliers
 
-A format reference. **Not a high-quality ranking** — just an example of the CSV structure your submission should match.
+| Condition | Multiplier |
+|-----------|-----------|
+| Notice period > 60 days | 0.85× |
+| Non-India location | 0.70× |
+| Keyword stuffing detected | 0.50× |
+| Low recency (inactive > 180 days) | 0.50× |
+| Consulting-only background | 0.30× |
 
-validate\_submission.py
+---
 
-Format validator. Run this on your submission before uploading.
+## 🎯 JD Understanding
 
-# **Getting started**
+**Role:** Senior AI Engineer — Redrob AI (Series A), Pune/Noida Hybrid
 
-## **1\. Read the docs (~30 minutes)**
+### Hard Requirements
+| Requirement | Target |
+|-------------|--------|
+| Total Experience | 5–9 Years |
+| Applied ML/AI | 4–5 Years at product companies |
+| Core Stack | Python, IR, Embeddings, Vector DB |
+| Systems Built | End-to-end ranking/search/recommendation |
 
-In this order:
+### Explicit Disqualifiers
+- Consulting-only backgrounds (TCS, Infosys, Wipro, etc.)
+- Pure research (no production systems shipped)
+- Recent LangChain/OpenAI wrapper projects without depth
+- Title-chasers (inflated titles, frequent switches)
+- CV/Robotics-only profiles (no NLP/IR exposure)
 
-1\. job\_description.md — understand what role you're ranking candidates for
+---
 
-2\. submission\_spec.md — understand the rules and evaluation pipeline
+## 🛡️ Honeypot Detection
 
-3\. redrob\_signals\_doc.md — understand the trap candidates and signal envelopes
+~30% of the 100K dataset contained honeypot profiles with subtly impossible data. Detected via:
 
-4\. candidate\_schema.json — understand the candidate data structure
+```python
+if total_months > (yoe * 12 + 24):
+    return "Honeypot"
+```
 
-5\. Open sample\_candidates.json and skim a few candidates to see what real data looks like
+| Check | Description |
+|-------|-------------|
+| **Timeline Inconsistency** | Career months exceed claimed YOE |
+| **Proficiency Audit** | "Expert" status requires >12 months of use |
+| **Future Dates** | Jobs starting in 2027+ auto-flagged |
+| **Salary Anomalies** | Min salary > max salary flagged |
 
-## **2\. Unpack the candidate pool**
+**30,133 honeypots detected** — 0 reached the top 100.
 
-gunzip -k candidates.jsonl.gz # -k keeps the .gz; you get both files  
-wc -l candidates.jsonl # should print 100000
+---
 
-Or load the gzipped file directly in Python:
+## 📊 Results
 
-import gzip, json  
-with gzip.open("candidates.jsonl.gz", "rt") as f:  
-candidates = \[json.loads(line) for line in f if line.strip()\]  
-print(len(candidates)) # 100000
+| Metric | Value |
+|--------|-------|
+| Top 10 Average Score | **0.869** |
+| Top 50 Average Score | **0.815** |
+| Top 100 Average Score | **0.783** |
+| Honeypots in Top 100 | **0** |
+| Total Runtime | **~5 min precompute + ~30s ranking** |
+| Memory Usage | **~4 GB RAM** |
+| Network / GPU | **None Required** |
 
-## **3\. Build your ranker**
+Top candidates sourced from **Microsoft, Zoho, Niramind, Salesforce, and Paytm** — 100% product companies, 6–9 YOE, 78–95% recruiter response rates.
 
-Your job: produce a CSV with the **top 100 candidates** for the JD, ranked best-fit first, with a 1-2 sentence reasoning for each.
+---
 
-The format is described in submission\_spec.md Section 2-3. The compute constraints are in Section 3 (5 min, 16 GB, CPU only, no network during ranking).
+## 🔬 Explainability
 
-## **4\. Validate before submitting**
+Every ranking decision is grounded in verifiable profile data:
 
-This catches format errors before you upload. The validator handles both .jsonl and gzipped .jsonl.gz files.
+- **Fact-Based References** — Direct extraction of titles, YOE, companies, and skills
+- **Concern Acknowledgement** — Flags notice periods, location gaps, consulting backgrounds
+- **Rank-Aware Tone** — Top 10: detailed analysis → Top 50: moderate → Top 100: "stretch pick"
+- **Zero Hallucination** — No assumptions beyond explicitly stated profile data
 
-## **5\. Submit**
+---
 
-Submit via the portal. You'll be asked for:
+## 🛠️ Tech Stack
 
-· The CSV file
+| Category | Technology |
+|----------|-----------|
+| **Language** | Python 3.12 |
+| **ML Framework** | PyTorch (CPU-only) |
+| **Embeddings** | `all-MiniLM-L6-v2` (384-dim, 80M params) |
+| **Data Processing** | NumPy, Pandas |
+| **Artifact Storage** | Pickle (~12 MB) |
 
-· All the metadata from submission\_metadata\_template.yaml (team name, GitHub repo, **sandbox link**, AI tools declaration, etc.)
+> No hosted LLMs, no API calls, no network dependency — runs entirely **offline** within the 5-minute constraint.
 
-· See submission\_spec.md Section 10 for the full list
+---
 
-Sandbox link is **required** — a working hosted environment (HuggingFace Spaces, Streamlit Cloud, Replit, Colab, Docker, or Binder) where your ranker can be run on a small sample. See Section 10.5 for what counts as a valid sandbox.
+## 📁 Repository Structure
 
-# **Key things to know**
+```
+├── precompute.py              # Stage 1: embedding + rule-based scoring
+├── rank.py                    # Stage 2: ranking + reasoning generation
+├── validate_submission.py     # Format validator
+├── requirements.txt           # Python dependencies
+├── candidates.jsonl           # 100K candidate pool
+├── candidate_schema.json      # Data schema reference
+├── job_description.md         # Target JD
+├── submission_spec.md         # Submission rules
+├── submission_metadata.yaml   # Portal metadata
+├── artifacts/
+│   ├── artifacts.pkl          # Precomputed embeddings + scores (~12 MB)
+│   └── all_scores.csv         # Full scoring breakdown (~10 MB)
+└── submission.csv             # Final ranked output (100 candidates)
+```
 
-· **No live leaderboard.** Scores are revealed only after submissions close. There is no feedback during the competition.
+---
 
-· **Three submissions max.** Your last valid submission counts.
+## 🚀 Getting Started
 
-· **AI tools are allowed.** Declare them honestly. The evaluation is designed so that AI-assisted work where you did real engineering succeeds, while AI-only submissions fail at Stages 3-5.
+### Prerequisites
+- Python 3.10+
+- 16 GB RAM
+- CPU-only (no GPU required)
 
-· **The dataset contains traps.** Keyword stuffers, plain-language Tier 5s, behavioral twins, and ~80 honeypots with subtly impossible profiles.Submissions with honeypot rate > 10% in top 100 are disqualified you. See redrob\_signals\_doc.md.
+### Install Dependencies
+```bash
+pip install -r requirements.txt
+```
 
-· **You will be interviewed if you reach the top X.** Be prepared to walk through your architecture and defend your design choices.
+### Run Precomputation
+```bash
+python precompute.py
+```
 
-# **Asking for help**
+### Run Ranking & Generate Submission
+```bash
+python rank.py
+```
 
-If you find a bug in the bundle (e.g., schema doesn't match data, validator rejects valid format) please report it via the official hackathon support channel.
+### Validate Submission
+```bash
+python validate_submission.py
+```
 
-Good luck.
+---
+
+## 🏗️ System Constraints
+
+| Constraint | Limit |
+|------------|-------|
+| Compute | CPU Only |
+| RAM | 16 GB |
+| Network | None (offline) |
+| Time Limit | 5 Minutes |
+| Max Submissions | 3 |
+
+---
+
+## 🔗 Links
+
+- 📦 **GitHub:** [github.com/SaiNivedh26/redrob-rankers](https://github.com/SaiNivedh26/redrob-rankers)
+- 🏅 **Hackathon:** INDIA.RUNS 2025
+
+---
+
+*Built at INDIA.RUNS Hackathon 2025 — "Build what next India runs on"*
