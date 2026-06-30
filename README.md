@@ -30,7 +30,7 @@ Looks beyond keyword stuffing.
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 ### Dual-Layer Ranking Engine
 
@@ -204,10 +204,43 @@ python validate_submission.py
 
 ---
 
-## 🔗 Links
+##  Links
 
+- **Live Demo:** [HuggingFace Space](https://pandago-planks.hf.space/) — Interactive demo showing top 32 candidates from our submission
 - **Submission File:** [Submission](submission.csv)
-- **PPT:** [ppt](https://storage.googleapis.com/vision-hack2skill-production/innovator/USER00011839/1782670886011-dataplankcompressed.pdf)
+- **PPT:** [Presentation](https://storage.googleapis.com/vision-hack2skill-production/innovator/USER00011839/1782670886011-dataplankcompressed.pdf)
+
+---
+
+## Interactive Demo
+
+Try our ranking system live at **[pandago-planks.hf.space](https://pandago-planks.hf.space/)**
+
+The demo showcases the **top 32 candidates** from our submission, ranked from 100,000 profiles using our hybrid engine.
+
+### What You Can Explore
+
+| Tab | Description |
+|-----|-------------|
+|  **Ranked Candidates** | Full ranking table with scores, embedding similarity, notice/location factors, and reasoning |
+|  **Score Breakdown** | Per-feature scoring for top 20 candidates showing how each dimension contributes |
+|  **Statistics** | Pipeline stats: 100K processed → 30K honeypots filtered → 69K scored → top 100 selected |
+| 🛡 **Honeypot Detection** | How we detect impossible profiles (timeline inconsistencies, fake expertise, future dates) |
+| ℹ️**About** | Architecture overview and methodology |
+
+### Key Features Demonstrated
+
+- **Real AI/ML Engineers** at the top — AI Engineer (Microsoft), Applied ML Engineer (Zoho), Senior NLP Engineer (Niramai)
+- **Score Range:** 0.898 (top) to 0.794 (rank 32)
+- **Zero Honeypots** in submission — 30,133 filtered from 100K pool
+- **Explainable Rankings** — Every candidate has specific, fact-based reasoning tied to profile data
+- **CPU-Only** — Runs entirely offline, no GPU or network required
+
+### Technology Stack
+
+- **Gradio 5.27.0** for the interactive UI
+- **Docker** containerization (Python 3.12-slim)
+- Deployed on **HuggingFace Spaces** with Docker SDK
 
 <br>
 
