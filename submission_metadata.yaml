@@ -1,18 +1,18 @@
-team_name: "redrob-rankers"
+team_name: "planks"
 
 primary_contact:
   name: "Sai Nivedh"
-  email: "sainivedh@example.com"
-  phone: "+91-XXXXXXXXXX"
+  email: "sainivedh@gmail.com"
+  phone: "+918300874166"
 
 team_members:
-  - name: "Sai Nivedh"
-    email: "sainivedh@example.com"
-    role: "ML Engineer"
+  - name: "varadha elizabeth kishore"
+    email: "varadaelizabeth2006@gmail.com"
+    role: "student"
 
-github_repo: "https://github.com/sai-nivedh-26/redrob-ranking"
+github_repo: "https://github.com/sai-nivedh-26/planks"
 
-sandbox_link: "https://huggingface.co/spaces/sai-nivedh-26/redrob-ranker"
+sandbox_link: "https://huggingface.co/spaces/Pandago/planks"
 
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
 
