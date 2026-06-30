@@ -12,7 +12,8 @@ team_members:
 
 github_repo: "https://github.com/sai-nivedh-26/planks"
 
-sandbox_link: "https://huggingface.co/spaces/Pandago/planks"
+sandbox_link: "https://pandago-planks.hf.space/"
+sandbox_link_hf: "https://huggingface.co/spaces/Pandago/planks"
 
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
 
